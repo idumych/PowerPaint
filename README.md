@@ -1,6 +1,8 @@
 PowerPaint
 ==========
 
+![PowerPaint: MS Paint, made native. Screenshots of PowerPaint on VitruvianOS, Linux and Haiku](docs/hero.png)
+
 PowerPaint is a native Haiku port of [JS Paint](https://github.com/1j01/jspaint),
 Isaiah Odhner's web remake of MS Paint. It is written in C++ against the
 Haiku API (no browser, no web runtime), keeps JS Paint's layout, tools and

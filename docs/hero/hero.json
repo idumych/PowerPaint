@@ -1,0 +1,13 @@
+{
+  "name": "PowerPaint",
+  "title": ["MS Paint,", "made native."],
+  "subtitle": ["A native Haiku port of JS Paint, the web remake", "of MS Paint: no browser, no web runtime."],
+  "chips": [["Haiku", ".hpkg"], ["Renku OS", ".hpkg"], ["VitruvianOS", ".deb"], ["Linux", "AppImage"]],
+  "footer": "JS Paint's tools  ·  Haiku's menus  ·  C++",
+  "style": "beos",
+  "cards": [
+    {"path": "../screenshots/vos-main-window.png", "caption": "PowerPaint · VitruvianOS", "crop": [0, 22, 650, 514], "x": 590, "y": 50, "width": 320, "angle": 3},
+    {"path": "../screenshots/linux-main-window.png", "caption": "PowerPaint · Linux", "crop": [0, 22, 643, 508], "x": 925, "y": 30, "width": 320, "angle": -4},
+    {"path": "../screenshots/haiku-main-window.png", "caption": "PowerPaint · Haiku", "crop": [0, 22, 650, 514], "x": 760, "y": 280, "width": 380, "angle": -2}
+  ]
+}
