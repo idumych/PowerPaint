@@ -15,7 +15,7 @@ Platforms
 |---|---|---|
 | Haiku R1/beta6, x86_64 | `.hpkg` | installed and run in a Haiku R1/beta6 VM; also installs on Renku OS x86_64 (not tested there) |
 | Renku OS, arm64 | `.hpkg` | built and checked statically only; not run (no arm64 test machine here) |
-| VitruvianOS (V\OS, a BeOS-like OS based on Linux), amd64 | `.deb` | installed and run on V\OS 0.6.3 in a VM |
+| VitruvianOS (V\OS, a BeOS-like OS based on Linux) 0.7, amd64 and arm64 | `.deb` | installed and run on V\OS 0.7.0 (amd64) and 0.7.0+git264 (emulated arm64) |
 | VitruvianOS, arm64 | `.deb` | built on an arm64 CI runner and checked statically only; not run |
 | Linux (X11 and Wayland, through [Hokku](https://github.com/idumych/hokku)), x86_64 | AppImage | run under Xvfb (X11) here, and started in CI under X11 and headless Wayland |
 | Linux, aarch64 | AppImage | started in CI on an arm64 runner under X11 and headless Wayland only |
